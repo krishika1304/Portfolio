@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>Krishika R — Full Stack Developer Portfolio</title>
+  <meta name="description" content="Krishika R — Full Stack Developer skilled in Java, Spring Boot, React.js and Node.js. B.Tech IT graduate (2026) with internship experience, three full-stack projects, and 350+ LeetCode problems solved. Open to Software Engineer, Java Full Stack, and React Developer roles." />
+  <meta name="theme-color" content="#f7f4ee" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== SKIP LINK (ACCESSIBILITY) ===================== -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#home" class="nav__brand" aria-label="Krishika R — home">
+
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#home" class="nav__link" data-nav>Home</a>
+        <a href="#about" class="nav__link" data-nav>About</a>
+        <a href="#education" class="nav__link" data-nav>Education</a>
+        <a href="#skills" class="nav__link" data-nav>Skills</a>
+        <a href="#experience" class="nav__link" data-nav>Experience</a>
+        <a href="#projects" class="nav__link" data-nav>Projects</a>
+        <a href="#certifications" class="nav__link" data-nav>Certifications</a>
+        <a href="#contact" class="nav__link nav__link--cta" data-nav>Contact</a>
+      </nav>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="home">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__glow hero__glow--1"></div>
+        <div class="hero__glow hero__glow--2"></div>
+      </div>
+
+      <div class="hero__inner">
+        <div class="hero__content">
+
+          <h1 class="hero__name">Krishika R</h1>
+          <p class="hero__role">Full Stack Developer <span class="hero__role-sep"></span></p>
+
+          <p class="hero__intro">
+            Recent B.Tech Information Technology graduate who builds complete web applications end to end —
+            from React interfaces down to Spring Boot APIs and relational data. Hands-on internship experience,
+            three shipped full-stack projects, and 350+ problems solved on LeetCode. Currently looking for an
+            entry-level Software Engineer, Java Full Stack Developer, or React Developer role.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">
+              View My Work <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+            <a href="#contact" class="btn btn--ghost">Contact Me</a>
+          </div>
+
+          <div class="hero__social" aria-label="Professional links">
+            <a href="https://github.com/krishika1304" class="social-link" aria-label="GitHub profile" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-github" aria-hidden="true"></i><span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/krishikar37/" class="social-link" aria-label="LinkedIn profile" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-linkedin" aria-hidden="true"></i><span>LinkedIn</span>
+            </a>
+            <a href="https://leetcode.com/u/Krishika13/" class="social-link" aria-label="LeetCode profile" target="_blank" rel="noopener noreferrer">
+              <i class="fa-solid fa-code" aria-hidden="true"></i><span>LeetCode</span>
+            </a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=krishikar37@gmail.com" class="social-link" aria-label="Email Krishika" target="_blank" rel="noopener noreferrer">
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i><span>Email</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Signature visual: the application stack she builds, rendered as a real architecture diagram -->
+        <div class="hero__stack" role="img" aria-label="Diagram of a full stack application: UI layer, API layer, and Data layer, connected top to bottom">
+          <div class="stack-layer stack-layer--ui">
+            <span class="stack-layer__label">UI LAYER</span>
+            <span class="stack-layer__tech">React.js · HTML5 · CSS3</span>
+          </div>
+          <div class="stack-connector" aria-hidden="true"></div>
+          <div class="stack-layer stack-layer--api">
+            <span class="stack-layer__label">API LAYER</span>
+            <span class="stack-layer__tech">Spring Boot · Node.js · Express</span>
+          </div>
+          <div class="stack-connector" aria-hidden="true"></div>
+          <div class="stack-layer stack-layer--data">
+            <span class="stack-layer__label">DATA LAYER</span>
+            <span class="stack-layer__tech">MySQL · MongoDB · JPA</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section" id="about">
+      <div class="section__inner">
+        <p class="section__eyebrow">01 · About</p>
+        <h2 class="section__title">Who I am</h2>
+
+        <div class="about__grid">
+          <p class="about__text">
+            I'm a recent B.Tech Information Technology graduate from PSNA College of Engineering and Technology, graduating in 2026 with a CGPA of 8.45. I got my first taste of production-style development during a Full Stack Development internship at Gateway Software Solutions, where I built features with React.js, Node.js, Express.js, and MongoDB. Outside of coursework, I've built three independent full-stack projects covering booking systems, real-time messaging, and assistive technology for the visually impaired — and I keep my problem-solving sharp with 350+ solved challenges on LeetCode.
+
+          </p>
+
+          <div class="about__stats">
+            <div class="stat-card">
+              <span class="stat-card__value">8.45</span>
+              <span class="stat-card__label">CGPA</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__value">350+</span>
+              <span class="stat-card__label">LeetCode Problems Solved</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__value">3</span>
+              <span class="stat-card__label">Full Stack Projects</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__value">3</span>
+              <span class="stat-card__label">Certifications</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EDUCATION ===================== -->
+    <section class="section section--alt" id="education">
+      <div class="section__inner">
+        <p class="section__eyebrow">02 · Education</p>
+        <h2 class="section__title">Academic background</h2>
+
+        <ol class="edu-list">
+          <li class="edu-card">
+            <div class="edu-card__mark" aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="edu-card__body">
+              <div class="edu-card__top">
+                <h3 class="edu-card__school">PSNA College of Engineering and Technology</h3>
+                <span class="edu-card__date">2022 – 2026</span>
+              </div>
+              <p class="edu-card__degree">B.Tech, Information Technology</p>
+              <p class="edu-card__detail">CGPA: 8.45</p>
+            </div>
+          </li>
+
+          <li class="edu-card">
+            <div class="edu-card__mark" aria-hidden="true"><i class="fa-solid fa-school"></i></div>
+            <div class="edu-card__body">
+              <div class="edu-card__top">
+                <h3 class="edu-card__school">Thaai Matric Higher Secondary School</h3>
+                <span class="edu-card__date">2019 – 2022</span>
+              </div>
+              <p class="edu-card__degree">HSC &amp; SSLC</p>
+              <p class="edu-card__detail">HSC: 89.5% (2021–2022) &nbsp;·&nbsp; SSLC: 98.4% (2019–2020)</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section class="section" id="skills">
+      <div class="section__inner">
+        <p class="section__eyebrow">03 · Skills</p>
+        <h2 class="section__title">Technical skills, by layer</h2>
+        <p class="section__subtitle">Organized the way I actually build applications — from what the user sees down to where the data lives.</p>
+
+        <div class="skills__grid">
+
+          <div class="skill-layer">
+            <div class="skill-layer__head">
+              <i class="fa-solid fa-display" aria-hidden="true"></i>
+              <h3>Frontend</h3>
+            </div>
+            <div class="skill-icons">
+              <div class="skill-card">
+                <div class="skill-icon"><i class="devicon-html5-plain colored"></i></div>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="devicon-css3-plain colored"></i></div>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="devicon-javascript-plain colored"></i></div>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="devicon-react-original colored"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-layer">
+            <div class="skill-layer__head">
+              <i class="fa-solid fa-server" aria-hidden="true"></i>
+              <h3>Backend</h3>
+            </div>
+            <div class="skill-icons">
+              <div class="skill-card">
+                <div class="skill-icon"><i class="devicon-nodejs-plain colored"></i></div>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="devicon-express-original"></i></div>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="devicon-spring-original colored"></i></div>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="devicon-thymeleaf-plain colored"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-layer">
+            <div class="skill-layer__head">
+              <i class="fa-solid fa-code" aria-hidden="true"></i>
+              <h3>Languages</h3>
+            </div>
+            <div class="skill-icons">
+              <div class="skill-card">
+                <div class="skill-icon"><i class="devicon-java-plain colored"></i></div>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="devicon-mysql-plain colored"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-layer">
+            <div class="skill-layer__head">
+              <i class="fa-solid fa-database" aria-hidden="true"></i>
+              <h3>Databases</h3>
+            </div>
+            <div class="skill-icons">
+              <div class="skill-card">
+                <div class="skill-icon"><i class="devicon-mongodb-plain colored"></i></div>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="devicon-mysql-plain colored"></i></div>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-layer">
+            <div class="skill-layer__head">
+              <i class="fa-solid fa-toolbox" aria-hidden="true"></i>
+              <h3>Tools &amp; Platforms</h3>
+            </div>
+            <div class="skill-icons">
+              <div class="skill-card">
+                <div class="skill-icon"><i class="devicon-git-plain colored"></i></div>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon"><i class="devicon-github-original"></i></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EXPERIENCE ===================== -->
+    <section class="section section--alt" id="experience">
+      <div class="section__inner">
+        <p class="section__eyebrow">04 · Experience</p>
+        <h2 class="section__title">Where I've worked</h2>
+
+        <div class="timeline">
+          <div class="timeline__item">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <div class="timeline__card-top">
+                <h3 class="timeline__role">Full Stack Development Intern</h3>
+                <span class="timeline__date">June 2025 – July 2025</span>
+              </div>
+              <p class="timeline__company">Gateway Software Solutions, Madurai</p>
+              <ul class="timeline__list">
+                <li>Developed web applications using React.js, Node.js, Express.js, and MongoDB.</li>
+                <li>Integrated REST APIs and built responsive user interfaces for a better user experience.</li>
+              </ul>
+              <div class="timeline__tags">
+                <span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>REST APIs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section class="section" id="projects">
+      <div class="section__inner">
+        <p class="section__eyebrow">05 · Projects</p>
+        <h2 class="section__title">Featured projects</h2>
+        <p class="section__subtitle">Three full-stack builds, each covering the interface, the API, and the data layer.</p>
+
+        <div class="projects__grid">
+
+          <article class="project-card">
+            <div class="project-card__head">
+              <i class="fa-solid fa-hotel" aria-hidden="true"></i>
+              <h3>Hotel Booking System</h3>
+            </div>
+            <p class="project-card__desc">
+              A full-stack hotel booking application for browsing hotels, checking room availability, and booking
+              rooms online. REST APIs built with Spring Data JPA connect the React interface to a MySQL database
+              that manages bookings and stores data efficiently.
+            </p>
+            <ul class="project-card__features">
+              <li>Real-time room availability checks</li>
+              <li>End-to-end booking flow, browse → book</li>
+              <li>REST API layer backed by Spring Data JPA</li>
+            </ul>
+            <div class="project-card__tech">
+              <span>React.js</span><span>Spring Boot</span><span>Spring Data JPA</span><span>MySQL</span>
+            </div>
+            <div class="project-card__links">
+              <a href="https://github.com/krishika1304/HotelBookingSystem" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__head">
+              <i class="fa-solid fa-comments" aria-hidden="true"></i>
+              <h3>Real-Time Chat Application</h3>
+            </div>
+            <p class="project-card__desc">
+              A real-time messaging application built with Java, Spring Boot, WebSocket, STOMP, and SockJS for
+              instant delivery. Spring Data JPA persists messages to MySQL, with a Thymeleaf, HTML, CSS, and
+              JavaScript front end.
+            </p>
+            <ul class="project-card__features">
+              <li>Instant messaging over WebSocket + STOMP</li>
+              <li>Persistent chat history via Spring Data JPA</li>
+              <li>Server-rendered UI with Thymeleaf</li>
+            </ul>
+            <div class="project-card__tech">
+              <span>Java</span><span>Spring Boot</span><span>WebSocket</span><span>STOMP</span><span>SockJS</span><span>MySQL</span><span>Thymeleaf</span>
+            </div>
+            <div class="project-card__links">
+              <a href="https://github.com/krishika1304/Chatapp" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
+            
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__head">
+              <i class="fa-solid fa-glasses" aria-hidden="true"></i>
+              <h3>Smart Sunglasses for Navigation</h3>
+            </div>
+            <p class="project-card__desc">
+              Assistive-technology smart sunglasses for visually impaired users, with obstacle detection and voice
+              alerts. Text recognition and navigation run on a Raspberry Pi using Python, OpenCV, and YOLO, paired
+              with a web interface.
+            </p>
+            <ul class="project-card__features">
+              <li>Real-time obstacle detection with YOLO + OpenCV</li>
+              <li>Voice alerts for navigation guidance</li>
+              <li>On-device processing on Raspberry Pi</li>
+            </ul>
+            <div class="project-card__tech">
+              <span>Python</span><span>OpenCV</span><span>YOLO</span><span>Raspberry Pi</span><span>React.js</span><span>Node.js</span>
+            </div>
+            <div class="project-card__links">
+              <a href="https://github.com/krishika1304/Brightway" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
+              
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CERTIFICATIONS & ACHIEVEMENTS ===================== -->
+    <section class="section section--alt" id="certifications">
+      <div class="section__inner">
+        <p class="section__eyebrow">06 · Certifications &amp; Achievements</p>
+        <h2 class="section__title">Recognition &amp; credentials</h2>
+
+        <div class="cert-achieve__grid">
+          <div class="cert-block">
+            <h3 class="cert-block__title"><i class="fa-solid fa-certificate" aria-hidden="true"></i> Certifications</h3>
+            <ul class="cert-list">
+              <li>
+                <span class="cert-list__name">Introduction to Front-End Development</span>
+                <span class="cert-list__issuer">Meta · Mar 2025</span>
+              </li>
+              <li>
+                <span class="cert-list__name">Introduction to Git and GitHub</span>
+                <span class="cert-list__issuer">Google · Apr 2025</span>
+              </li>
+              <li>
+                <span class="cert-list__name">Introduction to MongoDB</span>
+                <span class="cert-list__issuer">MongoDB University · Jun 2024</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="cert-block">
+            <h3 class="cert-block__title"><i class="fa-solid fa-trophy" aria-hidden="true"></i> Achievements &amp; Activities</h3>
+            <ul class="cert-list">
+              <li>
+                <span class="cert-list__name">Third Prize — Ticket Booking Web Application</span>
+                <span class="cert-list__issuer">Techomania '24 Symposium, PSNACET</span>
+              </li>
+              <li>
+                <span class="cert-list__name">Finalist — IMPAIRATHON 2024</span>
+                <span class="cert-list__issuer">National-level hackathon for assistive technology solutions</span>
+              </li>
+              <li>
+                <span class="cert-list__name">350+ problems solved on LeetCode</span>
+                <span class="cert-list__issuer">Strengthening problem-solving and DSA skills</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section" id="contact">
+      <div class="section__inner">
+        <p class="section__eyebrow">07 · Contact</p>
+        <h2 class="section__title">Let's work together</h2>
+        <p class="section__subtitle">
+          Open to entry-level Software Engineer, Java Full Stack Developer, and React Developer roles.
+          Reach out directly or send a message below.
+        </p>
+
+        <div class="contact__grid">
+          <div class="contact__info">
+            <a class="contact__row" href="tel:+916369430069">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              <span>+91 63694 30069</span>
+            </a>
+            <a class="contact__row" href="https://mail.google.com/mail/?view=cm&fs=1&to=krishikar37@gmail.com" target="_blank" rel="noopener noreferrer">
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              <span>krishikar37@gmail.com</span>
+            </a>
+            <a class="contact__row" href="https://www.linkedin.com/in/krishikar37/" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a class="contact__row" href="https://github.com/krishika1304/" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+              <span>GitHub</span>
+            </a>
+            <a class="contact__row" href="https://leetcode.com/u/Krishika13/" target="_blank" rel="noopener noreferrer">
+              <i class="fa-solid fa-code" aria-hidden="true"></i>
+              <span>LeetCode</span>
+            </a>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required aria-required="true" />
+              <span class="form-error" id="nameError"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required aria-required="true" />
+              <span class="form-error" id="emailError"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" required aria-required="true" />
+              <span class="form-error" id="subjectError"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+              <span class="form-error" id="messageError"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">
+              Send Message <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+            </button>
+
+            <p class="contact-form__status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p>&copy; <span id="year"></span> Krishika R</p>
+      <div class="footer__links">
+        <a href="[Add GitHub URL]" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+        <a href="[Add LinkedIn URL]" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=krishikar37@gmail.com" aria-label="Email" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== BACK TO TOP ===================== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
